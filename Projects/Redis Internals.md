@@ -17,6 +17,7 @@ How Redis works internally — starting from how one server handles many clients
 - [[Trie]]
 - [[Radix Trie]]
 - [[Redis Persistence]]
+- [[Redis Objects and Encodings]]
 - [[Protocol]]
 - [[HTTP]]
 - [[REST]]
