@@ -31,7 +31,7 @@ Systems that truly snapshot at high frequency (LSM-tree databases) cheat the sam
 - Recovery cost is the mirror image: snapshots load fast (binary/compact), logs replay slowly (O(history)) — which is why logs need compaction and snapshots don't.
 - Real-world instances:
   - **Redis**: RDB = snapshot, AOF = log (+ AOF rewrite = compaction). See [[Redis Persistence]].
-  - **PostgreSQL**: WAL = log, base backup + checkpoint = snapshot.
+  - **PostgreSQL**: WAL = log, base backup + checkpoint = snapshot. See [[Write-Ahead Log]].
   - **Kafka**: the log *is* the storage; compaction is log compaction.
   - **Event sourcing**: the event log is the source of truth; snapshots are optional accelerators.
   - **Filesystems/VMs**: journaling (log) vs image backup (snapshot).
