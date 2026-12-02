@@ -27,6 +27,7 @@ So HTTPS = "HTTP inside TLS," not a separate protocol — see [[HTTP]] for how t
 - [[HTTP]] — what HTTPS is made of
 - [[RESP]] — a non-HTTP protocol secured by the same layer
 - [[Protocol]] — TLS's place in the stack
+- [[End-to-End Encryption]] — same primitives, different trust boundary (server can't read)
 
 ## Questions / Things to revisit
 
