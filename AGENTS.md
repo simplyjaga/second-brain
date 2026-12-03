@@ -26,7 +26,7 @@ This vault is **public** on GitHub — never include private information, creden
 2. Search the entire vault for the concept, alternative names, aliases, and related sources before creating anything.
 3. Maintain one canonical knowledge note per meaningful concept. Reuse and link to existing notes across learning journeys; never create duplicate concept notes.
 4. Preserve original explanations, useful content, references, and attribution. Never silently rewrite or remove personal explanations. Propose substantive corrections or clearly separate suggested additions from the owner's understanding.
-5. Show a clear diff for edits to existing notes. Do not commit, push, create remotes, or delete existing files without explicit approval.
+5. Show a clear diff for edits to existing notes. **Never commit, push, create remotes, or delete existing files until the owner has reviewed the changes and explicitly approved.** The workflow is: make edits → report what changed and wait → commit and push only after the owner says so.
 
 ## Structure and note types
 
