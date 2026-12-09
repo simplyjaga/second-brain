@@ -23,6 +23,7 @@ How Redis works internally — starting from how one server handles many clients
 - [[REST]]
 - [[RESP]]
 - [[TLS]]
+- [[Morris Counter]]
 
 ## Learning resources
 
